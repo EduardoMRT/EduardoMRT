@@ -1,95 +1,54 @@
-<h1 align="center">Olá! 👋 Eu sou o Eduardo Teixeira</h1>
+# Eduardo Teixeira
 
-<p align="center">
-  💻 Desenvolvedor Java | 🎓 Estudante UNESP | 📦 Entusiasta de Pesquisa Operacional
-</p>
+**Desenvolvedor Java · APIs fiscais e integração com sistemas legados · Pesquisa Operacional**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/eduardomrteixeira/">
-    <img src="https://img.shields.io/badge/LinkedIn-eduardomrteixeira-blue?style=flat&logo=linkedin" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=EduardoMRT&label=Visualizações&color=0e75b6&style=flat" alt="EduardoMRT" />
-</p>
+Santa Cruz do Rio Pardo, SP · [LinkedIn](https://www.linkedin.com/in/eduardomrteixeira/)
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre
 
-Sou desenvolvedor Java na **Gemmap Sistemas**, atuando em sistemas críticos de emissão fiscal e integração entre municípios. Trabalho com tecnologias como **Spring Boot**, **Kafka**, **CI/CD**, e **Kubernetes**, com foco na modernização de sistemas legados e na construção de soluções escaláveis.
+Desenvolvo as APIs por trás de notas fiscais eletrônicas e da arrecadação de ISS de prefeituras, e faço sistemas legados conversarem com a web moderna.
 
-Estudo **Sistemas de Informação na UNESP Bauru** e desenvolvo projetos pessoais e acadêmicos em:
+- Desenvolvedor Java na **Gemmap Sistemas** desde 2024. Trabalho com NFS-e (padrão nacional e ABRASF), Nota Fiscal de Água e Saneamento e DES-IF. Os sistemas em que atuo são usados por ao menos 20 municípios e processam cerca de 100 mil notas por mês.
+- Sócio-fundador da **ETX Tech**, que desenvolve produtos próprios de software, como mensalidades com emissão de NFS-e e um gerador de relatórios em PDF.
+- Cursando Sistemas de Informação na **UNESP Bauru** (2024–2028). Monitor de Algoritmos I e estudante de Pesquisa Operacional.
+- Apresentei *"Utilizando o CGAL para a construção de No Fit Polygons"* no **CNMAC 2026**.
 
-- 📦 **Problemas de empacotamento (2D irregular, NFP)**
-- ⚙️ **Sistemas distribuídos com Apache Kafka**
-- 🧠 **Aplicações matemáticas em computação**
+## Em que eu trabalho
 
----
+| Área | O que faço |
+|---|---|
+| APIs fiscais | NFS-e Nacional (ADN, certificados ICP-Brasil), NFAg, ISS e DES-IF, com Java e Spring Boot |
+| Sistemas legados | Integração de bancos Oracle 9i com APIs modernas, como a do PNCP |
+| Implantação | Docker, k3s/Kubernetes, Helm e pipelines de CI/CD com GitHub Actions |
+| Pesquisa Operacional | Nesting e empacotamento 2D irregular com C++, CGAL e CPLEX |
 
-## 🛠️ Tecnologias
+## Tecnologias
 
-### 🚀 Backend
-![Java](https://img.shields.io/badge/Java_21-F80000?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-black?style=flat&logo=apachekafka)
+- **Back-end:** Java · Spring Boot · Spring Security (JWT) · APIs REST · Oracle · PL/SQL
+- **Infra:** Docker · k3s · Helm · GitHub Actions
+- **Algoritmos e dados:** C++ · CGAL · CPLEX · programação inteira mista
+- **Também já usei:** C · C# · PHP · Kotlin · TypeScript · Python
 
-### ☁️ DevOps e Infra
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-GKE-326CE5?style=flat&logo=kubernetes)
-![CI/CD](https://img.shields.io/badge/GitHub_Actions-Automation-2088FF?style=flat&logo=githubactions)
+## Projetos em destaque
 
-### 📊 Dados, Algoritmos e Pesquisa
-![Python](https://img.shields.io/badge/Python-Scientific-3776AB?style=flat&logo=python)
-![C++](https://img.shields.io/badge/C++-CGAL/SFML-00599C?style=flat&logo=cplusplus)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql)
+| Projeto | O que é |
+|---|---|
+| [gateway-api](https://github.com/EduardoMRT/gateway-api) | Gateway HTTP que permite a bancos Oracle 9i, sem TLS moderno nem funções de JSON, consumirem APIs como a do PNCP direto do PL/SQL. Java 21, threads virtuais, cache e allowlist de hosts |
+| [nfp-generator](https://github.com/EduardoMRT/nfp-generator) | Visualização e geração de No Fit Polygons em C++, usada em empacotamento 2D irregular (UNESP) |
+| [mybarber](https://github.com/EduardoMRT/mybarber) | Back-end de agendamento para barbearias, em Java |
+| API de NFS-e Nacional *(privado)* | Integração com o Ambiente de Dados Nacional (ADN), com gestão de múltiplos certificados digitais e deploy em contêineres |
+| NFAgAPI *(privado)* | API de Nota Fiscal de Água e Saneamento Eletrônica, multi-tenant, com JWT, certificados A1 e testes de carga com k6 |
+| Dotted-Board Model *(em andamento)* | Implementação em C++ do modelo de nesting de Toledo et al. (2013), com CGAL e CPLEX |
 
----
+## Formação
 
-## 🎓 Formação
+- Sistemas de Informação, UNESP Bauru (2024–2028)
+- Técnico em Desenvolvimento de Sistemas e Técnico em Informática para Internet, ETEC
+- FETEPS 2024, com o projeto de hidroponia automatizada
 
-- 🎓 **Sistemas de Informação – UNESP Bauru** *(2024–2028)*
-- 🧑‍🏫 Monitor de Algoritmos I – 1º semestre de 2025
-- 📘 **Técnico em Desenvolvimento de Sistemas – ETEC**
-- 📗 **Técnico em Informática para Internet – ETEC**
-- 📊 **Especialização Técnica em Gestão de Projetos – ETEC (cursando)**
-- 🧠 Certificações por Google, Cisco e IBM (Dados, Segurança, Analytics)
-- 🌱 Participação na **FETEPS 2024** com projeto de **Hidroponia Automatizada**
+## Contato
 
----
-
-## 🧪 Projetos em destaque/recentes
-
-| Projeto | Tecnologias | Descrição |
-|--------|-------------|-----------|
-| 🔄 **Emissor RPS** | Spring Boot | Sistema para emissão de notas fiscais |
-| 📦 **NFP Visualizer** | C++ (CGAL + SFML) | Visualizador de polígonos de não-intersecção para empacotamento irregular |
-| 📐 **MathLab UNESP** | Python, NumPy, GeoGebra | Scripts e visualizações sobre álgebra linear, vetores e geometria computacional |
-
----
-
-## 📈 GitHub Insights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EduardoMRT&show_icons=true&theme=dark&locale=pt-BR&card_width=700px"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EduardoMRT&theme=dark&locale=pt-br" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoMRT&layout=compact&theme=dark&langs_count=8"/>
-</p>
-
----
-
-## ✨ Citação favorita
-
-<p align="center"><em>
-"Conheça todas as teorias, domine todas as técnicas, mas ao tocar uma alma humana, seja apenas outra alma humana."<br>
-— Carl Gustav Jung
-</em></p>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/EduardoMRT/EduardoMRT/output/snake.svg" alt="Snake animation" />
-</div>
-
+Aberto a conversas sobre vagas de Desenvolvedor Java/Back-end e sobre palestras.
+[LinkedIn](https://www.linkedin.com/in/eduardomrteixeira/)
