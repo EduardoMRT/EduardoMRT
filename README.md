@@ -37,7 +37,6 @@ Desenvolvo as APIs por trás de notas fiscais eletrônicas e da arrecadação de
 |---|---|
 | [gateway-api](https://github.com/EduardoMRT/gateway-api) | Gateway HTTP que permite a bancos Oracle 9i, sem TLS moderno nem funções de JSON, consumirem APIs como a do PNCP direto do PL/SQL. Java 21, threads virtuais, cache e allowlist de hosts |
 | [nfp-generator](https://github.com/EduardoMRT/nfp-generator) | Visualização e geração de No Fit Polygons em C++, usada em empacotamento 2D irregular (UNESP) |
-| [mybarber](https://github.com/EduardoMRT/mybarber) | Back-end de agendamento para barbearias, em Java |
 | API de NFS-e Nacional *(privado)* | Integração com o Ambiente de Dados Nacional (ADN), com gestão de múltiplos certificados digitais e deploy em contêineres |
 | NFAgAPI *(privado)* | API de Nota Fiscal de Água e Saneamento Eletrônica, multi-tenant, com JWT, certificados A1 e testes de carga com k6 |
 | Dotted-Board Model *(em andamento)* | Implementação em C++ do modelo de nesting de Toledo et al. (2013), com CGAL e CPLEX |
